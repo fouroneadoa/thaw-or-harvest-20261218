@@ -1,0 +1,36 @@
+PASS kinds 4 suits x 16 = 64
+PASS weathers = 18
+PASS card pool 64 x 18 = 1152
+PASS frosts 16 patterns x 4 tempers = 64
+PASS glasshouses = 20
+PASS house quotas sum to win goal = 120
+PASS tools = 40
+PASS unique kind names = 64
+PASS unique tool names = 40
+PASS title length <= 200 = true
+     title (152 chars): THAW OR HARVEST: frost cracks the glass +4 a turn — stoke the stove or pick the bed before it freezes — 1,152 cards, 64 frosts, 20 glasshouses, 40 tools
+PASS counter ember beats glass = 4
+PASS counter glass beats seed = 4
+PASS counter seed beats rain = 4
+PASS counter rain beats ember = 4
+PASS counter non-pair is 0 = 0
+PASS cover deck+hand+discard = 26
+PASS cover heat 10+4+2 = [10,4,2,16]
+PASS cover spare 16-14 = 2
+PASS cover stoke warmth/coal = [36,0]
+PASS cover harvest/crack = [87,18,false]
+PASS cover vent harvest/crack/draw = [72,14,2]
+PASS boss deck+hand+discard = 26
+PASS boss heat 15+4+2+2 = [15,4,2,2,23]
+PASS boss spare 23-18 = 5
+PASS boss stoke warmth = 16
+PASS boss harvest shatters = [100,22,true,-7]
+PASS boss vent harvest/crack = [85,18]
+PASS ledger rows = [200,120,64,69,75]
+PASS ledger total 200+120+64+69+75 = 528
+PASS greedy bot result = "win"
+PASS reckless bot result = "loss"
+     greedy: harvest 126, warmth 44, turns 19, shatters 0
+     reckless: harvest 90, warmth 0, turns 9, shatters 2
+PASS bot run is deterministic = [126,44,19]
+AUDIT PASS — all checks green

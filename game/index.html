@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THAW OR HARVEST — a card game about keeping the glass alive</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d3b42; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    width: min(100vw, 160vh); height: auto; aspect-ratio: 1280 / 800;
+    display: block; box-shadow: 0 12px 48px rgba(0,0,0,0.45); cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"
+  aria-label="Thaw or Harvest: Old Frost cracks the glasshouse pane +4 a turn. Stoke the stove, harvest a bed, or vent the glass."></canvas>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="art.js"></script>
+<script src="render.js"></script>
+<script src="scenes.js"></script>
+<script src="input.js"></script>
+</body>
+</html>
